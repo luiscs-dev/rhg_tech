@@ -1,0 +1,11 @@
+Supplier ID,Supplier Name,Material,Quantity,Unit,Unit Price,Purchase Date
+SUP-001,Acme Steel ,Steel,"1,250",kg,$3.50,2024-03-01
+SUP-002, GreenPoly,polymer,2,t,1200,01/03/2024
+SUP-001,Acme Steel,steel,1250,kg,3.50,2024-03-01
+SUP-003,Nord Timber,Timber,500000,g,0.02,March 5 2024
+SUP-004,,aluminium,300,kg,5,2024/03/07
+SUP-005,Volt Cells,battery cells,-40,kg,80,2024-03-02
+SUP-006,Hydro Co,water treatment,10,,15,not a date
+SUP-007,Acme Steel,steel,0,kg,3.5,2024-03-09
+TOTAL,,,2000000,,,
+SUP-008,Zenith,Copper,"3,000",KG,$9.10,2024-03-11
