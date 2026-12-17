@@ -119,7 +119,7 @@ def _conform_row(row, cfg: dict) -> tuple[dict | None, list[Reject]]:
         rec = {k: round(v, nd) if isinstance(v, float) else v for k, v in rec.items()}
     return rec, []
 
-def conform(raw: pd.DataFrame) -> ConformResult:
+def conform(raw: pd.DataFrame,  config: dict = CONFIG) -> ConformResult:
     """Conform a raw procurement DataFrame to the standardized schema.
 
     Args:
@@ -134,7 +134,7 @@ def conform(raw: pd.DataFrame) -> ConformResult:
     Nothing is silently dropped or guessed: rows_in always equals rows_clean + rows_rejected.
     Raises ValueError (before touching any row) if the config or the file's columns are wrong.
     """
-    config = CONFIG ##TODO: Add a validation fuction of the config definition to avoid missing fields
+    #TODO: Add a validation fuction of the config definition to avoid missing fields
 
     columns = list(config["fields"])
     dedupe_keys = (config.get("dedupe") or {}).get("keys") or columns
